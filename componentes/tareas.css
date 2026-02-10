@@ -1,0 +1,22 @@
+/* Lista centrada y espaciada uniformemente con Flexbox */
+
+.tareas{
+  text-align: center;
+}
+
+.tareas__list{
+  display: flex;
+  justify-content: center;      
+  align-items: center;          
+  gap: 25px;                    
+  list-style: none;
+  padding: 20px;
+}
+
+
+.tareas__item{
+  background-color: antiquewhite;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+}

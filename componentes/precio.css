@@ -1,0 +1,26 @@
+.precio{
+  text-align: center;
+  padding: 40px;
+}
+
+.precio__cards{
+  display: flex;
+  justify-content: center;   
+  gap: 25px;                 
+  margin-top: 20px;
+}
+
+/* tarjetas */
+.precio__card{
+  flex: 1;
+  max-width: 220px;
+  padding: 25px;
+  background: #f4f4f4;
+  border-radius: 12px;
+}
+
+.precio__price{
+  font-size: 28px;
+  font-weight: bold;
+  margin: 15px 0;
+}

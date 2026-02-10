@@ -1,0 +1,44 @@
+@import url(componentes/logo.css);
+@import url(componentes/tareas.css);
+@import url(componentes/testimonio.css);
+@import url(componentes/footer.css);
+@import url(componentes/precio.css);
+
+body{
+    font-family: 'Courier New', Courier, monospace;
+}
+
+header{
+    display: flex;
+    height: 70px;
+    justify-content: space-between;
+    background-color: beige;
+    align-items: center;
+    padding: 20px;
+}
+
+
+.sidebar{
+  width: 200px;
+  height: 100vh;
+  background: #222;
+  padding: 20px;
+}
+
+/* contenedor del menú */
+.sidebar__nav{
+  display: flex;
+  flex-direction: column;     /* ahora es vertical */
+  justify-content: space-evenly; /* separación uniforme */
+  height: 300px;
+}
+
+/* items */
+.sidebar__item{
+  color: white;
+  text-decoration: none;
+  padding: 12px;
+  text-align: center;
+  background: #333;
+  border-radius: 6px;
+}
